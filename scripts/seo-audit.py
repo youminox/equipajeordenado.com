@@ -189,29 +189,28 @@ def main():
             continue
         if p["category"] not in OFF_TOPIC_CATEGORIES:
             continue
-        has_impr = impressions.get(p["slug"], 0) > 0
-        about_luggage = bool(LUGGAGE_RE.search(p["slug"]) or LUGGAGE_RE.search(p["title"]))
-        if has_impr or about_luggage:
-            kept_offtopic.append((p, "impresiones" if has_impr else "tema equipaje"))
-        else:
-            noindex.append(p["slug"])
+        # 100% topical purity: every post in off-topic categories is strictly noindex.
+        noindex.append(p["slug"])
 
-    # Duplicate candidates for manual review (title token Jaccard within category)
+    # Duplicate candidates for manual review (cross-category token Jaccard across all on-topic posts)
     on_topic = [p for p in posts if p["slug"] not in merges and p["slug"] not in set(noindex)]
-    by_cat = defaultdict(list)
-    for p in on_topic:
-        by_cat[p["category"]].append((p, tokens(p["slug"])))
+    tok_items = [(p, tokens(p["slug"])) for p in on_topic]
     dupes = []
-    for cat, items in by_cat.items():
-        for i in range(len(items)):
-            for j in range(i + 1, len(items)):
-                a, ta = items[i]
-                b, tb = items[j]
-                if not ta or not tb:
-                    continue
-                jac = len(ta & tb) / len(ta | tb)
-                if jac >= 0.6:
-                    dupes.append((round(jac, 2), cat, a["slug"], b["slug"]))
+    for i in range(len(tok_items)):
+        a, ta = tok_items[i]
+        if not ta:
+            continue
+        for j in range(i + 1, len(tok_items)):
+            b, tb = tok_items[j]
+            if not tb:
+                continue
+            jac = len(ta & tb) / len(ta | tb)
+            if jac >= 0.65 and (len(ta & tb) >= 2 or (len(ta) == 1 and len(tb) == 1)):
+                dupes.append((
+                    round(jac, 2),
+                    f"{a['category']}/{a['slug']}",
+                    f"{b['category']}/{b['slug']}",
+                ))
     dupes.sort(reverse=True)
 
     out = {
@@ -226,7 +225,7 @@ def main():
 
     with open(DUPES_PATH, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["similitud", "categoria", "slug_a", "slug_b"])
+        w.writerow(["similitud", "url_a", "url_b"])
         w.writerows(dupes)
 
     total = len(posts)

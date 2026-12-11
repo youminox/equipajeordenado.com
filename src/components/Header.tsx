@@ -95,13 +95,18 @@ export default function Header() {
             {NAV_ITEMS.map((item) => (
               <div
                 key={item.label}
-                className="relative"
+                className="relative group"
                 onMouseEnter={() => item.children && setOpenDropdown(item.label)}
                 onMouseLeave={() => setOpenDropdown(null)}
               >
                 {item.children ? (
                   <button
                     type="button"
+                    onClick={() =>
+                      setOpenDropdown(
+                        openDropdown === item.label ? null : item.label
+                      )
+                    }
                     className="flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-gray-700 transition hover:bg-gray-50 hover:text-primary cursor-pointer"
                   >
                     {item.label}
@@ -128,13 +133,20 @@ export default function Header() {
                   </Link>
                 )}
 
-                {item.children && openDropdown === item.label && (
-                  <div className="absolute left-0 top-full pt-1 w-64 z-50">
+                {item.children && (
+                  <div
+                    className={`absolute left-0 top-full pt-1 w-64 z-50 transition-all duration-150 ${
+                      openDropdown === item.label
+                        ? "visible opacity-100 pointer-events-auto"
+                        : "invisible opacity-0 pointer-events-none group-hover:visible group-hover:opacity-100 group-hover:pointer-events-auto group-focus-within:visible group-focus-within:opacity-100 group-focus-within:pointer-events-auto"
+                    }`}
+                  >
                     <div className="rounded-2xl border border-gray-100 bg-white p-2 shadow-xl">
                       {item.children.map((child) => (
                         <Link
                           key={child.href}
                           href={child.href}
+                          onClick={() => setOpenDropdown(null)}
                           className="block rounded-xl px-3.5 py-2.5 text-sm font-medium text-gray-700 transition hover:bg-light-bg hover:text-primary"
                         >
                           {child.label}

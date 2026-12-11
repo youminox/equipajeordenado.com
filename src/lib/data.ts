@@ -138,18 +138,22 @@ export function getPostBySlug(slug: string): Post | undefined {
   return postBySlug.get(slug);
 }
 
-/** Category listing: indexable posts first, editorial (rewritten) first among them. */
+/** Category listing: indexable posts only for on-topic categories; capped for off-topic archives. */
 export function getPostsByCategorySlug(categorySlug: string): Post[] {
   const inCat = posts.filter(
     (p) =>
       p.category === categorySlug ||
       p.categories.some((c) => c.slug === categorySlug)
   );
-  const rank = (p: Post) => (p.editorial ? 0 : isPostIndexable(p) ? 1 : 2);
-  return inCat
-    .map((p, i) => ({ p, i }))
-    .sort((a, b) => rank(a.p) - rank(b.p) || a.i - b.i)
-    .map(({ p }) => p);
+  if (isCategoryIndexable(categorySlug)) {
+    const indexableInCat = inCat.filter(isPostIndexable);
+    const rank = (p: Post) => (p.editorial ? 0 : 1);
+    return indexableInCat
+      .map((p, i) => ({ p, i }))
+      .sort((a, b) => rank(a.p) - rank(b.p) || a.i - b.i)
+      .map(({ p }) => p);
+  }
+  return inCat.slice(0, 12);
 }
 
 const FEATURED_SLUGS = [

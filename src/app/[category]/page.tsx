@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
@@ -46,7 +47,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    ...(indexable ? {} : { robots: { index: false, follow: true } }),
+    ...(indexable ? {} : { robots: { index: false, follow: false } }),
     openGraph: {
       title: `${title} | ${SITE_NAME}`,
       description,
@@ -115,11 +116,13 @@ export default async function CategoryPage({ params }: { params: Params }) {
                     className="group flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white transition-all duration-300 hover:shadow-xl hover:border-primary/40 hover:-translate-y-1"
                   >
                     <div className="aspect-[16/9] overflow-hidden bg-gray-100 relative">
-                      <img
+                      <Image
                         src={getImageUrl(post.featuredImageUrl)}
                         alt={post.title}
+                        width={640}
+                        height={360}
+                        sizes="(max-width: 640px) 100vw, 384px"
                         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                        loading="lazy"
                       />
                       <span className="absolute top-3 left-3 rounded-full bg-primary/90 backdrop-blur-xs px-3 py-1 text-[11px] font-bold text-white shadow">
                         {post.categoryName}
@@ -191,11 +194,12 @@ export default async function CategoryPage({ params }: { params: Params }) {
                         className="group flex gap-3 rounded-xl p-2 transition hover:bg-white"
                       >
                         <div className="h-14 w-14 flex-shrink-0 overflow-hidden rounded-lg bg-gray-200">
-                          <img
+                          <Image
                             src={getImageUrl(p.featuredImageUrl)}
                             alt={p.title}
+                            width={112}
+                            height={112}
                             className="h-full w-full object-cover"
-                            loading="lazy"
                           />
                         </div>
                         <div className="min-w-0 flex-1">

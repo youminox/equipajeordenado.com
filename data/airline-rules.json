@@ -9,7 +9,21 @@
     "includedInBasicFare": "Sí",
     "notes": "La tarifa Basic incluye maleta de cabina y accesorio bajo el asiento. En vuelos llenos la maleta puede enviarse a bodega sin coste.",
     "sourceUrl": "https://www.iberia.com/pe/equipajes/de-mano/",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-permitido-por-iberia-medidas/"
+  },
+  {
+    "id": "iberia-express",
+    "name": "Iberia Express",
+    "country": "España",
+    "cabinSize": "56 x 40 x 25 cm",
+    "cabinWeight": "10 kg",
+    "personalItem": "40 x 30 x 15 cm",
+    "includedInBasicFare": "Sí",
+    "notes": "Las tarifas Express y Classic incluyen maleta de cabina de 10 kg y artículo personal bajo el asiento. En vuelos con alta ocupación el trolley puede bajar gratis a bodega en puerta.",
+    "sourceUrl": "https://www.iberiaexpress.com/es/informacion-general/equipaje/de-mano",
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-iberia-express-medidas-y-peso/"
   },
   {
     "id": "air-europa",
@@ -21,7 +35,8 @@
     "includedInBasicFare": "Sí",
     "notes": "La tarifa Lite incluye maleta de cabina de 10 kg y accesorio, pero no equipaje facturado.",
     "sourceUrl": "https://www.aireuropa.com/pe/es/aea/informacion-para-volar/equipaje/equipaje-de-mano.html",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/air-europa-medidas-y-normas-para-equipaje-de-mano/"
   },
   {
     "id": "vueling",
@@ -33,7 +48,21 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa Basic solo incluye la pieza bajo el asiento; la maleta de cabina se contrata aparte o con tarifas superiores.",
     "sourceUrl": "https://www.vueling.com/es/prepara-tu-viaje/equipaje/equipaje-de-cabina",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-vueling-medidas-y-peso/"
+  },
+  {
+    "id": "binter",
+    "name": "Binter Canarias",
+    "country": "España",
+    "cabinSize": "52 x 40 x 25 cm (E195) / 45 x 35 x 20 cm (ATR)",
+    "cabinWeight": "8 kg",
+    "personalItem": "Bolso pequeño bajo asiento",
+    "includedInBasicFare": "Sí",
+    "notes": "En reactores Embraer E195-E2 la maleta de cabina es de hasta 52 x 40 x 25 cm (8 kg); en vuelos interinsulares con turbohélice ATR-72 el límite de cabina es 45 x 35 x 20 cm con entrega gratuita a pie de avión.",
+    "sourceUrl": "https://www.bintercanarias.com/informacion/equipaje",
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-binter-medidas-y-peso/"
   },
   {
     "id": "ryanair",
@@ -45,7 +74,21 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa básica solo incluye el bolso pequeño bajo el asiento; la maleta de 10 kg en cabina requiere Prioridad y 2 equipajes de mano.",
     "sourceUrl": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-permitido-en-ryanair-medidas-y-peso/"
+  },
+  {
+    "id": "wizz-air",
+    "name": "Wizz Air",
+    "country": "Hungría",
+    "cabinSize": "55 x 40 x 23 cm",
+    "cabinWeight": "10 kg",
+    "personalItem": "40 x 30 x 20 cm (hasta 10 kg)",
+    "includedInBasicFare": "No",
+    "notes": "Todas las tarifas incluyen gratis 1 bolso bajo asiento de 40 x 30 x 20 cm (10 kg). La maleta con ruedas en cabina (55 x 40 x 23 cm) requiere contratar Wizz Priority.",
+    "sourceUrl": "https://wizzair.com/es-es/informacion-y-servicios/informacion-de-viaje/equipaje",
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-wizz-air-medidas-y-peso/"
   },
   {
     "id": "easyjet",
@@ -57,7 +100,21 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa básica incluye solo el bolso bajo el asiento (hasta 15 kg); la maleta grande de cabina se paga aparte o va incluida en asientos Up Front/Extra Legroom.",
     "sourceUrl": "https://www.easyjet.com/en/help/baggage/cabin-bags",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/reglas-del-equipaje-de-mano-en-easyjet-evita-cobros-extra/"
+  },
+  {
+    "id": "tap-air-portugal",
+    "name": "TAP Air Portugal",
+    "country": "Portugal",
+    "cabinSize": "55 x 40 x 20 cm",
+    "cabinWeight": "10 kg",
+    "personalItem": "40 x 30 x 15 cm (hasta 2 kg)",
+    "includedInBasicFare": "Sí",
+    "notes": "Las tarifas Economy incluyen 1 maleta de cabina de hasta 10 kg (8 kg en ciertas rutas regionales) y 1 artículo personal de hasta 2 kg bajo el asiento.",
+    "sourceUrl": "https://www.flytap.com/es-es/equipaje/equipaje-de-mano",
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-tap-air-portugal-medidas-y-peso/"
   },
   {
     "id": "latam",
@@ -69,7 +126,8 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa Basic solo incluye el artículo personal; la maleta de mano puede comprarse hasta 6 horas antes del vuelo.",
     "sourceUrl": "https://www.latamairlines.com/pe/es/centro-ayuda/preguntas/equipaje/incluido/dimensiones-peso",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/cuales-son-las-medidas-del-equipaje-de-mano-en-latam/"
   },
   {
     "id": "avianca",
@@ -81,7 +139,21 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa Basic solo incluye el artículo personal; la maleta de mano se compra al reservar o en el check-in.",
     "sourceUrl": "https://ayuda.avianca.com/hc/es/articles/13080259544219--Qu%C3%A9-es-el-equipaje-de-mano-y-c%C3%B3mo-puedo-comprarlo",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-avianca-dimensiones-y-restricciones-actualizadas/"
+  },
+  {
+    "id": "arajet",
+    "name": "Arajet",
+    "country": "República Dominicana",
+    "cabinSize": "55 x 40 x 25 cm",
+    "cabinWeight": "12 kg",
+    "personalItem": "40 x 25 x 20 cm (hasta 6 kg)",
+    "includedInBasicFare": "No",
+    "notes": "La tarifa Smart incluye solo 1 artículo personal de hasta 6 kg bajo el asiento; la maleta de cabina de 12 kg se incluye en paquetes superiores o se agrega online.",
+    "sourceUrl": "https://www.arajet.com/es/informacion-de-equipaje",
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-arajet-medidas-y-peso/"
   },
   {
     "id": "aeromexico",
@@ -93,7 +165,8 @@
     "includedInBasicFare": "Sí",
     "notes": "En la tarifa Básica, los 10 kg son el peso combinado entre la maleta de mano y el artículo personal (hasta 15 kg en tarifas superiores).",
     "sourceUrl": "https://www.aeromexico.com/es-mx/equipaje/equipaje-de-mano",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-aeromexico-peso-y-tamano-que-si-aceptan/"
   },
   {
     "id": "copa-airlines",
@@ -105,7 +178,8 @@
     "includedInBasicFare": "Sí",
     "notes": "Todas las tarifas, incluida Basic, permiten una maleta de mano de 10 kg y un artículo personal bajo el asiento sin cargo adicional.",
     "sourceUrl": "https://www.copaair.com/es-gs/informacion-al-viajar/informacion-de-equipaje/equipaje-de-mano/",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/cuanto-puede-pesar-el-equipaje-de-mano-en-copa-airlines/"
   },
   {
     "id": "jetsmart",
@@ -117,7 +191,8 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa más económica solo incluye el bolso o mochila bajo el asiento; la maleta de cabina es más barata si se compra online antes del vuelo.",
     "sourceUrl": "https://www.jetsmart.com/blog/equipaje-de-cabina-que-necesitas-saber",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/que-medidas-acepta-jetsmart-sin-pagar-equipaje-adicional/"
   },
   {
     "id": "sky-airline",
@@ -129,7 +204,8 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa Zero solo incluye el artículo personal; Plus y superiores suman la maleta de mano de hasta 12 kg.",
     "sourceUrl": "https://www.skyairline.com/es/chile/equipaje",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/que-tamano-de-equipaje-de-mano-acepta-sky-airline/"
   },
   {
     "id": "volaris",
@@ -141,7 +217,8 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa Zero (o Básica) solo incluye un objeto personal bajo el asiento. Cuando la tarifa incluye maleta de mano, el peso combinado de ambas piezas es de hasta 20 kg.",
     "sourceUrl": "https://cms.volaris.com/es/informacion-util/politicas-de-equipaje/",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-permitido-en-volaris-que-mochila-si-pasa/"
   },
   {
     "id": "viva-aerobus",
@@ -153,7 +230,8 @@
     "includedInBasicFare": "No",
     "notes": "La tarifa Zero solo incluye el artículo personal; la maleta de mano de 10 kg viene en tarifas superiores o se paga aparte.",
     "sourceUrl": "https://www.vivaaerobus.com/es-mx/info/preparate-para-volar/politicas-de-equipaje",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-viva-aerobus-medidas-y-peso/"
   },
   {
     "id": "aerolineas-argentinas",
@@ -165,7 +243,8 @@
     "includedInBasicFare": "No",
     "notes": "En vuelos nacionales, las tarifas Promo y Base solo incluyen un artículo personal de hasta 3 kg; el carry-on viene incluido desde la tarifa Plus.",
     "sourceUrl": "https://www.aerolineas.com.ar/es-eu/equipaje/franquicia",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/que-medidas-exige-aerolineas-argentinas-para-el-equipaje-de-mano/"
   },
   {
     "id": "american-airlines",
@@ -177,7 +256,8 @@
     "includedInBasicFare": "Sí",
     "notes": "Basic Economy también permite una maleta de mano y un artículo personal. Algunos destinos internacionales aplican límites de peso propios.",
     "sourceUrl": "https://www.aa.com/i18n/travel-info/baggage/carry-on-baggage.jsp?locale=es",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/que-maleta-puedes-llevar-en-american-airlines-sin-pagar-extra/"
   },
   {
     "id": "united-airlines",
@@ -189,7 +269,8 @@
     "includedInBasicFare": "Depende de la tarifa",
     "notes": "Basic Economy solo permite el artículo personal en vuelos nacionales y la mayoría de rutas cortas; en vuelos transatlánticos, transpacíficos y algunos a Sudamérica sí se permite maleta de mano.",
     "sourceUrl": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-en-united-airlines-dimensiones-y-peso-permitido/"
   },
   {
     "id": "delta",
@@ -201,7 +282,8 @@
     "includedInBasicFare": "Sí",
     "notes": "Basic Economy incluye maleta de mano y artículo personal. En aviones regionales de 50 plazas o menos la maleta se entrega a pie de avión sin coste.",
     "sourceUrl": "https://www.delta.com/us/en/baggage/carry-on-baggage",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-permitido-en-delta-airlines-guia-practica/"
   },
   {
     "id": "klm",
@@ -213,7 +295,8 @@
     "includedInBasicFare": "Depende de la tarifa",
     "notes": "La tarifa Economy Basic en rutas europeas seleccionadas solo incluye el bolso bajo el asiento; desde Economy Light se incluye además la maleta de cabina (12 kg combinados).",
     "sourceUrl": "https://www.klm.com/information/baggage/hand-baggage-allowance",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-permitido-por-klm-guia/"
   },
   {
     "id": "air-france",
@@ -225,7 +308,8 @@
     "includedInBasicFare": "Sí",
     "notes": "Economy Light incluye maleta de cabina y accesorio con 12 kg en total entre ambos, pero no equipaje facturado.",
     "sourceUrl": "https://wwws.airfrance.fr/information/bagages/bagage-cabine-soute",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/air-france-medidas-exactas-del-equipaje-de-mano/"
   },
   {
     "id": "lufthansa",
@@ -237,6 +321,7 @@
     "includedInBasicFare": "Depende de la tarifa",
     "notes": "Economy Light incluye maleta de cabina de 8 kg; la tarifa Economy Basic de algunas rutas europeas solo permite el artículo personal.",
     "sourceUrl": "https://www.lufthansa.com/ao/en/carry-on-baggage",
-    "verifiedAt": "2026-11-21"
+    "verifiedAt": "2026-12-11",
+    "guideUrl": "/reglas-de-equipaje/equipaje-de-mano-permitido-en-lufthansa-evita-sorpresas-en-el-aeropuerto/"
   }
 ]

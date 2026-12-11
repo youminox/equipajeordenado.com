@@ -161,6 +161,41 @@ const nextConfig: NextConfig = {
           "/reglas-de-equipaje/todo-sobre-el-equipaje-de-mano-en-air-france/",
         permanent: true,
       },
+      {
+        source:
+          "/:category/equipaje-de-mano-permitido-por-klm-guia-2025/",
+        destination:
+          "/reglas-de-equipaje/equipaje-de-mano-permitido-por-klm-guia/",
+        permanent: true,
+      },
+      {
+        source:
+          "/:category/equipaje-de-mano-permitido-por-iberia-medidas-2025/",
+        destination:
+          "/reglas-de-equipaje/equipaje-de-mano-permitido-por-iberia-medidas/",
+        permanent: true,
+      },
+      {
+        source:
+          "/:category/las-mejores-maletas-de-mano-inteligentes-para-2024/",
+        destination:
+          "/tipos/maletas-de-mano-inteligentes-que-ofrecen/",
+        permanent: true,
+      },
+      {
+        source:
+          "/:category/las-mejores-maletas-de-mano-samsonite-winfield-2-para-2024/",
+        destination:
+          "/marcas/las-mejores-maletas-de-mano-samsonite-winfield/",
+        permanent: true,
+      },
+      {
+        source:
+          "/:category/las-mejores-maletas-de-mano-samsonite-para-2024/",
+        destination:
+          "/marcas/las-mejores-maletas-de-mano-samsonite/",
+        permanent: true,
+      },
       // Numbered WordPress duplicate clones (-2 .. -99) -> canonical base article
       {
         source: "/:category/:slug-:num(\\d{1,2})/",

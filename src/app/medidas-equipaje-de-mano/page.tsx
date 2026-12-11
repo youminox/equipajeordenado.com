@@ -36,13 +36,18 @@ export const metadata: Metadata = {
 
 /** Slug fragments used to find our detailed guide for each airline. */
 const AIRLINE_SLUG_KEYS: Record<string, string[]> = {
-  iberia: ["iberia"],
+  iberia: ["por-iberia-medidas"],
+  "iberia-express": ["iberia-express"],
   "air-europa": ["air-europa"],
   vueling: ["vueling"],
+  binter: ["binter"],
   ryanair: ["ryanair"],
+  "wizz-air": ["wizz-air"],
   easyjet: ["easyjet"],
+  "tap-air-portugal": ["tap-air-portugal"],
   latam: ["latam"],
   avianca: ["avianca"],
+  arajet: ["arajet"],
   aeromexico: ["aeromexico"],
   "copa-airlines": ["copa"],
   jetsmart: ["jetsmart"],

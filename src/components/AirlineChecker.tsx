@@ -95,7 +95,7 @@ export default function AirlineChecker() {
               href={selected.guideUrl}
               className="shrink-0 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-xs font-bold text-white transition hover:bg-primary-dark"
             >
-              Ver todas las reglas de aerolíneas
+              Ver guía completa de {selected.name}
               <svg
                 className="h-4 w-4"
                 fill="none"

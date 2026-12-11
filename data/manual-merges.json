@@ -326,5 +326,77 @@
   "se-puede-llevar-juguetes-en-el-equipaje-de-mano": {
     "to": "/regulaciones/que-juguetes-se-pueden-llevar-en-el-equipaje-de-mano/",
     "reason": "Juguetes en el equipaje de mano"
+  },
+  "reglas-de-equipaje-de-mano-en-viva-air-lo-que-debes-saber": {
+    "to": "/medidas-equipaje-de-mano/",
+    "reason": "Viva Air cesó operaciones; redirigir a tabla verificada de aerolíneas"
+  },
+  "que-marcas-permiten-mas-de-una-pieza-de-mano": {
+    "to": "/reglas-de-equipaje/que-aerolineas-permiten-dos-piezas-como-equipaje-de-mano/",
+    "reason": "Artículo mal titulado; consolidar con aerolíneas que permiten dos piezas de mano"
+  },
+  "que-tipo-de-herramientas-estan-permitidas-en-el-equipaje-de-mano": {
+    "to": "/que-se-puede-llevar-en-el-equipaje-de-mano/que-herramientas-estan-prohibidas/",
+    "reason": "Canibalización entre herramientas permitidas y prohibidas en equipaje de mano"
+  },
+  "equipaje-de-mano-en-aerolineas-low-cost-de-europa-guia-comparativa": {
+    "to": "/reglas-de-equipaje/comparativa-equipaje-de-mano-permitido-por-aerolineas-low-cost/",
+    "reason": "Canibalización comparativa de aerolíneas low cost"
+  },
+  "que-considerar-al-elegir-el-equipaje-de-mano-para-vuelos-internacionales": {
+    "to": "/curiosidades/cuales-son-las-reglas-para-el-equipaje-de-mano-en-vuelos-internacionales/",
+    "reason": "Canibalización inter-categoría sobre equipaje de mano en vuelos internacionales"
+  },
+  "las-mejores-maletas-de-mano-para-viajes-internacionales-modelos-top": {
+    "to": "/curiosidades/cuales-son-las-reglas-para-el-equipaje-de-mano-en-vuelos-internacionales/",
+    "reason": "Canibalización inter-categoría sobre equipaje de mano en viajes internacionales"
+  },
+  "maletas-de-mano-para-viajeros-de-tren-opciones-recomendadas": {
+    "to": "/curiosidades/que-tipo-de-equipaje-de-mano-es-mejor-para-viajes-en-tren/",
+    "reason": "Canibalización inter-categoría sobre equipaje de mano para viajes en tren"
+  },
+  "las-mejores-maletas-de-mano-con-ruedas-que-modelo-elegir": {
+    "to": "/curiosidades/que-tipo-de-ruedas-son-mejores-para-el-equipaje-de-mano/",
+    "reason": "Canibalización inter-categoría sobre ruedas de maletas de mano"
+  },
+  "maletas-de-mano-para-viajes-de-meditacion-que-buscar": {
+    "to": "/guias/que-llevar-en-el-equipaje-de-mano-para-un-viaje-de-meditacion/",
+    "reason": "Canibalización inter-categoría sobre equipaje de mano para viajes de meditación"
+  },
+  "que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-viajes-en-coche": {
+    "to": "/seguridad/que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-el-avion/",
+    "reason": "Consolidar variantes clónicas de medidas de seguridad con el equipaje de mano"
+  },
+  "que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-viajes-de-negocios": {
+    "to": "/seguridad/que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-el-avion/",
+    "reason": "Consolidar variantes clónicas de medidas de seguridad con el equipaje de mano"
+  },
+  "que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-excursiones": {
+    "to": "/seguridad/que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-el-avion/",
+    "reason": "Consolidar variantes clónicas de medidas de seguridad con el equipaje de mano"
+  },
+  "que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-cruceros": {
+    "to": "/seguridad/que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-el-avion/",
+    "reason": "Consolidar variantes clónicas de medidas de seguridad con el equipaje de mano"
+  },
+  "que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-parques-tematicos": {
+    "to": "/seguridad/que-medidas-de-seguridad-tomar-con-el-equipaje-de-mano-en-el-avion/",
+    "reason": "Consolidar variantes clónicas de medidas de seguridad con el equipaje de mano"
+  },
+  "que-considerar-al-llevar-articulos-de-higiene-en-el-equipaje-de-mano": {
+    "to": "/guias/como-empacar-articulos-de-higiene-en-el-equipaje-de-mano/",
+    "reason": "Canibalización inter-categoría sobre artículos de higiene en el equipaje de mano"
+  },
+  "tips-para-maximizar-el-espacio-de-tu-mochila-de-viaje": {
+    "to": "/consejos/como-maximizar-el-espacio-en-el-equipaje-de-mano/",
+    "reason": "Canibalización inter-categoría sobre maximizar espacio en equipaje de mano"
+  },
+  "que-marcas-economicas-de-equipaje-de-mano-son-mas-recomendadas": {
+    "to": "/curiosidades/que-marcas-de-equipaje-de-mano-son-mas-recomendadas/",
+    "reason": "Canibalización inter-categoría sobre marcas recomendadas de equipaje de mano"
+  },
+  "que-reglas-existen-para-el-equipaje-de-mano-en-vuelos-de-corta-distancia": {
+    "to": "/regulaciones/que-reglas-existen-para-el-equipaje-de-mano-en-vuelos-de-larga-distancia/",
+    "reason": "Consolidar reglas de equipaje de mano en vuelos de corta y larga distancia"
   }
 }

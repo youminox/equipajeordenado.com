@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import Header from "@/components/Header";
@@ -42,7 +43,34 @@ const DATED_SLUG_REDIRECTS: Record<string, string> = {
     "politica-de-equipaje-de-mano-de-easyjet-que-puedes-llevar-gratis",
   "todo-sobre-el-equipaje-de-mano-en-air-france-para-2025":
     "todo-sobre-el-equipaje-de-mano-en-air-france",
+  "equipaje-de-mano-permitido-por-klm-guia-2025":
+    "equipaje-de-mano-permitido-por-klm-guia",
+  "equipaje-de-mano-permitido-por-iberia-medidas-2025":
+    "equipaje-de-mano-permitido-por-iberia-medidas",
+  "las-mejores-maletas-de-mano-inteligentes-para-2024":
+    "maletas-de-mano-inteligentes-que-ofrecen",
+  "las-mejores-maletas-de-mano-samsonite-winfield-2-para-2024":
+    "las-mejores-maletas-de-mano-samsonite-winfield",
+  "las-mejores-maletas-de-mano-samsonite-para-2024":
+    "las-mejores-maletas-de-mano-samsonite",
 };
+
+function resolveMergeFallback(slug: string): string | undefined {
+  const direct = getMergeTarget(slug);
+  if (direct) return direct;
+  if (DATED_SLUG_REDIRECTS[slug]) {
+    const datedMerge = getMergeTarget(DATED_SLUG_REDIRECTS[slug]);
+    if (datedMerge) return datedMerge;
+  }
+  const numberedMatch = slug.match(/^(.+)-(\d{1,2})$/);
+  if (numberedMatch) {
+    const candidateBase = numberedMatch[1];
+    const resolvedBase = DATED_SLUG_REDIRECTS[candidateBase] || candidateBase;
+    const baseMerge = getMergeTarget(resolvedBase);
+    if (baseMerge) return baseMerge;
+  }
+  return undefined;
+}
 
 function resolveCanonicalBasePost(slug: string) {
   if (DATED_SLUG_REDIRECTS[slug]) {
@@ -197,7 +225,7 @@ export default async function ArticlePage({ params }: { params: Params }) {
   const post = getPostBySlug(slug);
 
   if (!post) {
-    const mergeTarget = getMergeTarget(slug);
+    const mergeTarget = resolveMergeFallback(slug);
     if (mergeTarget) {
       permanentRedirect(mergeTarget);
     }
@@ -356,18 +384,17 @@ export default async function ArticlePage({ params }: { params: Params }) {
               {/* Featured Image — Dinamica.pe rounded-2xl shadow-md */}
               {post.featuredImageUrl && (
                 <div className="mt-8 overflow-hidden rounded-2xl border border-gray-100 shadow-md">
-                  <img
+                  <Image
                     src={getImageUrl(post.featuredImageUrl)}
                     alt={post.title}
+                    width={1200}
+                    height={675}
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 768px"
                     className="w-full max-h-[430px] object-cover"
-                    fetchPriority="high"
-                    decoding="async"
                   />
                 </div>
               )}
-
-              {/* Above-the-fold AdSense Banner */}
-              <AdBanner className="my-8" />
 
               {/* Automatic Table of Contents (TOC) */}
               {toc.length >= 2 && (
@@ -488,11 +515,12 @@ export default async function ArticlePage({ params }: { params: Params }) {
 
               {/* Author Box (Charlie Lingán — E-E-A-T SEO) */}
               <div className="mt-10 rounded-2xl border border-gray-200 bg-gray-50/70 p-6 flex flex-col sm:flex-row items-center sm:items-start gap-5">
-                <img
+                <Image
                   src="/images/Charlie-Lingan.jpg"
                   alt="Charlie Lingán"
+                  width={160}
+                  height={160}
                   className="h-20 w-20 rounded-2xl object-cover shrink-0 shadow-sm"
-                  loading="lazy"
                 />
                 <div className="text-center sm:text-left">
                   <span className="text-[11px] font-bold uppercase tracking-wider text-primary">
@@ -529,11 +557,13 @@ export default async function ArticlePage({ params }: { params: Params }) {
                         className="group flex flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white transition-all hover:shadow-lg hover:border-primary/40"
                       >
                         <div className="aspect-[16/9] overflow-hidden bg-gray-100">
-                          <img
+                          <Image
                             src={getImageUrl(rp.featuredImageUrl)}
                             alt={rp.title}
+                            width={640}
+                            height={360}
+                            sizes="(max-width: 640px) 100vw, 360px"
                             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                            loading="lazy"
                           />
                         </div>
                         <div className="p-4">
@@ -576,11 +606,12 @@ export default async function ArticlePage({ params }: { params: Params }) {
                           className="group flex gap-3 rounded-xl p-2 transition hover:bg-white"
                         >
                           <div className="h-14 w-14 flex-shrink-0 overflow-hidden rounded-lg bg-gray-200">
-                            <img
+                            <Image
                               src={getImageUrl(p.featuredImageUrl)}
                               alt={p.title}
+                              width={112}
+                              height={112}
                               className="h-full w-full object-cover"
-                              loading="lazy"
                             />
                           </div>
                           <div className="min-w-0 flex-1">

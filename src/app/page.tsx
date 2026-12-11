@@ -37,6 +37,7 @@ import {
   SITE_URL,
   SITE_DESCRIPTION,
 } from "@/lib/data";
+import { AIRLINE_RULES } from "@/lib/airlines";
 
 export const metadata: Metadata = {
   title: {
@@ -118,6 +119,7 @@ export default function HomePage() {
   const explorerPosts = getRecentPosts(48).map(toPostCard);
   const categories = getIndexableCategories().filter((c) => c.count > 0);
   const totalGuides = getIndexablePosts().length;
+  const totalAirlines = AIRLINE_RULES.length;
   const homeAmazonContext = getContextualAmazonProducts(
     "home",
     "guias",
@@ -225,7 +227,7 @@ export default function HomePage() {
       note: "Estándar 55 × 40 × 20 cm (con ruedas)",
     },
     {
-      v: 20,
+      v: totalAirlines,
       dec: 0,
       u: "aerolíneas",
       l: "Tablas oficiales verificadas",
@@ -443,7 +445,7 @@ export default function HomePage() {
                 <strong className="text-[#0f172a]">Equipaje Ordenado</strong>{" "}
                 documentamos al milímetro las{" "}
                 <strong className="text-[#0f172a]">
-                  medidas oficiales de 20 aerolíneas, las normativas TSA/UE de
+                  medidas oficiales de {totalAirlines} aerolíneas, las normativas TSA/UE de
                   seguridad y más de {totalGuides} guías prácticas
                 </strong>{" "}
                 para que empaques como un profesional.
@@ -516,7 +518,7 @@ export default function HomePage() {
                 [
                   "📏",
                   "Medidas Verificadas",
-                  "Alto, ancho, profundidad y peso en cabina de 20 aerolíneas.",
+                  `Alto, ancho, profundidad y peso en cabina de ${totalAirlines} aerolíneas.`,
                 ],
                 [
                   "💧",
@@ -696,7 +698,7 @@ export default function HomePage() {
                   className="btn btn-amber shine text-sm"
                   data-magnetic
                 >
-                  Ver tabla completa de 20 aerolíneas
+                  Ver tabla completa de {totalAirlines} aerolíneas
                 </Link>
                 <Link
                   href="/regulaciones/cuales-son-las-restricciones-de-peso-para-el-equipaje-de-mano/"
