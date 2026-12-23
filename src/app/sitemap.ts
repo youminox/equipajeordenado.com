@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/equipaje-de-mano/`, lastModified: latestOverall, priority: 0.9 },
     { url: `${SITE_URL}/medidas-equipaje-de-mano/`, lastModified: airlinesIso, priority: 0.9 },
     { url: `${SITE_URL}/hola-hablamos/`, priority: 0.5 },
+    { url: `${SITE_URL}/carlos-eden-lingan-borja/`, lastModified: latestOverall, priority: 0.6 },
   ];
 
   const categoryEntries: MetadataRoute.Sitemap = categories

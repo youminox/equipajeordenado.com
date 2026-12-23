@@ -14,6 +14,8 @@ export const ADSENSE_ID = "ca-pub-1070738569472471";
 export const GA_ID = "G-BVHPKNW89H";
 export const AUTHOR_NAME = "Charlie Lingán";
 export const AUTHOR_URL = `${SITE_URL}/hola-hablamos/`;
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
+export const LEGAL_EMAIL = "info@charlielingan.com";
 
 export function getPostUrl(post: { category: string; slug: string }): string {
   return `/${post.category}/${post.slug}/`;

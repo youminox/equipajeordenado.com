@@ -29,8 +29,8 @@ export default function Footer() {
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-gray-400">
               Tu guía especializada en equipaje de mano, normativas de cabina
-              por aerolínea, comparativas de maletas y consejos para viajar
-              solo con cabina. Creado por Charlie Lingán.
+              por aerolínea, comparativas de maletas y cubos organizadores para
+              viajar solo con cabina.
             </p>
           </div>
 
@@ -190,8 +190,18 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-gray-800/80 pt-8 text-center text-xs text-gray-500">
+        <div className="mt-12 border-t border-gray-800/80 pt-8 text-center text-xs text-gray-400 space-y-2">
           <p>
+            Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-sky-400 underline underline-offset-4 hover:text-sky-300 transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
+          </p>
+          <p className="text-gray-500">
             &copy; Equipaje Ordenado — Todos los derechos reservados. Guías
             verificadas de viaje y equipaje de cabina.
           </p>
